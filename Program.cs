@@ -50,6 +50,12 @@ namespace LAB08_1
             Department emptyDepartment = new Department("Empty Department");
             Console.WriteLine($"Average salary (empty): {emptyDepartment.CalculateAverageSalary()}");
             Console.ReadLine();
+
+
+
+            Department department2 = new Department("Design");
+            department2.AddEmployee(p1);
+
         }
     }
 }

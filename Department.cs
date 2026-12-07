@@ -23,8 +23,13 @@ namespace LAB08_1
                     return false;
                 }
             }
+            if (employees.Count > 5)
+            {
+                return false;
+            }
             employees.Add(employee);
             return true;
+
         }
         public bool RemoveEmployee(int id)
         {
@@ -165,5 +170,6 @@ namespace LAB08_1
                 Console.WriteLine(emp); 
             }
         }
+
     }
 }
